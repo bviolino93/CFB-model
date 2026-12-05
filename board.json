@@ -1,0 +1,61 @@
+{
+ "updated": "2026-12-05T22:08:16.487118+00:00",
+ "games": [
+  {
+   "commence": "2026-12-06T01:00:00Z",
+   "away": "UCLA Bruins",
+   "home": "Indiana Hoosiers",
+   "market": "spreads",
+   "pick": "Indiana Hoosiers",
+   "point": -14.0,
+   "price": -110,
+   "book": "draftkings",
+   "lean": 0.17,
+   "ev": -0.0343,
+   "win_chance": 0.5054,
+   "sources": "combined"
+  },
+  {
+   "commence": "2026-12-06T01:00:00Z",
+   "away": "North Texas Mean Green",
+   "home": "UTSA Roadrunners",
+   "market": "spreads",
+   "pick": "North Texas Mean Green",
+   "point": 4.5,
+   "price": -110,
+   "book": "draftkings",
+   "lean": -0.0,
+   "ev": -0.0187,
+   "win_chance": 0.514,
+   "sources": "market"
+  },
+  {
+   "commence": "2026-12-06T01:00:00Z",
+   "away": "North Texas Mean Green",
+   "home": "UTSA Roadrunners",
+   "market": "totals",
+   "pick": "Under",
+   "point": 57.5,
+   "price": 100,
+   "book": "fanduel",
+   "lean": -0.0,
+   "ev": -0.0253,
+   "win_chance": 0.4874,
+   "sources": "market"
+  },
+  {
+   "commence": "2026-12-06T01:00:00Z",
+   "away": "UCLA Bruins",
+   "home": "Indiana Hoosiers",
+   "market": "totals",
+   "pick": "Over",
+   "point": 40.5,
+   "price": -110,
+   "book": "draftkings",
+   "lean": 0.0,
+   "ev": -0.0255,
+   "win_chance": 0.5105,
+   "sources": "market"
+  }
+ ]
+}
