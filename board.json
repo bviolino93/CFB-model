@@ -1,0 +1,33 @@
+{
+ "updated": "2026-12-12T13:51:19.150611+00:00",
+ "games": [
+  {
+   "commence": "2026-12-12T20:00:00Z",
+   "away": "Army Black Knights",
+   "home": "Navy Midshipmen",
+   "market": "spreads",
+   "pick": "Army Black Knights",
+   "point": 2.5,
+   "price": 100,
+   "book": "fanduel",
+   "lean": -0.0,
+   "ev": -0.0263,
+   "win_chance": 0.4868,
+   "sources": "market"
+  },
+  {
+   "commence": "2026-12-12T20:00:00Z",
+   "away": "Army Black Knights",
+   "home": "Navy Midshipmen",
+   "market": "totals",
+   "pick": "Over",
+   "point": 37.5,
+   "price": -112,
+   "book": "draftkings",
+   "lean": 0.0,
+   "ev": -0.0279,
+   "win_chance": 0.5136,
+   "sources": "market"
+  }
+ ]
+}
