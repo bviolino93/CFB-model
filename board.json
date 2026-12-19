@@ -1,0 +1,89 @@
+{
+ "updated": "2026-12-19T13:51:36.840276+00:00",
+ "games": [
+  {
+   "commence": "2026-12-19T20:30:00Z",
+   "away": "Boise State Broncos",
+   "home": "Texas Longhorns",
+   "market": "spreads",
+   "pick": "Texas Longhorns",
+   "point": -17.5,
+   "price": -110,
+   "book": "fanduel",
+   "lean": 0.2,
+   "ev": -0.0376,
+   "win_chance": 0.5041,
+   "sources": "combined"
+  },
+  {
+   "commence": "2026-12-19T17:00:00Z",
+   "away": "Iowa Hawkeyes",
+   "home": "Tennessee Volunteers",
+   "market": "spreads",
+   "pick": "Iowa Hawkeyes",
+   "point": 3.5,
+   "price": -104,
+   "book": "fanduel",
+   "lean": 0.17,
+   "ev": 0.0038,
+   "win_chance": 0.5117,
+   "sources": "combined"
+  },
+  {
+   "commence": "2026-12-19T20:30:00Z",
+   "away": "Boise State Broncos",
+   "home": "Texas Longhorns",
+   "market": "totals",
+   "pick": "Under",
+   "point": 51.5,
+   "price": -112,
+   "book": "fanduel",
+   "lean": -0.0,
+   "ev": -0.0299,
+   "win_chance": 0.5125,
+   "sources": "market"
+  },
+  {
+   "commence": "2026-12-20T00:30:00Z",
+   "away": "Texas Tech Red Raiders",
+   "home": "Miami Hurricanes",
+   "market": "spreads",
+   "pick": "Miami Hurricanes",
+   "point": -7.5,
+   "price": -110,
+   "book": "draftkings",
+   "lean": 0.0,
+   "ev": -0.0446,
+   "win_chance": 0.5005,
+   "sources": "market"
+  },
+  {
+   "commence": "2026-12-20T00:30:00Z",
+   "away": "Texas Tech Red Raiders",
+   "home": "Miami Hurricanes",
+   "market": "totals",
+   "pick": "Under",
+   "point": 62.5,
+   "price": -105,
+   "book": "fanduel",
+   "lean": -0.0,
+   "ev": -0.0279,
+   "win_chance": 0.4979,
+   "sources": "market"
+  },
+  {
+   "commence": "2026-12-19T17:00:00Z",
+   "away": "Iowa Hawkeyes",
+   "home": "Tennessee Volunteers",
+   "market": "totals",
+   "pick": "Under",
+   "point": 36.5,
+   "price": -108,
+   "book": "draftkings",
+   "lean": -0.0,
+   "ev": -0.0362,
+   "win_chance": 0.5005,
+   "sources": "market"
+  }
+ ]
+}
