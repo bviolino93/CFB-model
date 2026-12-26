@@ -1,0 +1,22 @@
+{
+  "updated": "Sat Dec 26, 15:50 UTC",
+  "picks": [
+    {
+      "away": "James Madison Dukes",
+      "home": "Pittsburgh Panthers",
+      "commence": "2026-12-26T19:00:00Z",
+      "market": "totals",
+      "pick": "Under",
+      "point": 49.5,
+      "price": -112,
+      "book": "FanDuel",
+      "stake": 5.0,
+      "win_chance": 0.5484180249280921,
+      "ev": 0.03807697575674579,
+      "why": "Over streak: James Madison has gone over in 3 straight games. When either team is on a run of 3+ overs, the under has hit about 54-56% against closing totals in every stretch since 2014 (1,275 games): the market overreacts to hot scoring runs.",
+      "game_id": 401874418,
+      "injuries": [],
+      "situation": []
+    }
+  ]
+}
