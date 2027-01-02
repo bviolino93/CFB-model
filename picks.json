@@ -1,0 +1,22 @@
+{
+  "updated": "Sat Jan 2, 15:40 UTC",
+  "picks": [
+    {
+      "away": "Ohio Bobcats",
+      "home": "North Dakota State Bison",
+      "commence": "2027-01-02T21:30:00Z",
+      "market": "totals",
+      "pick": "Under",
+      "point": 43.5,
+      "price": -108,
+      "book": "DraftKings",
+      "stake": 5.0,
+      "win_chance": 0.5514201762977473,
+      "ev": 0.06199441361047631,
+      "why": "Over streak: Ohio has gone over in 3 straight games and North Dakota State has gone over in 3 straight games. When either team is on a run of 3+ overs, the under has hit about 54-56% against closing totals in every stretch since 2014 (1,275 games): the market overreacts to hot scoring runs.",
+      "game_id": 401923399,
+      "injuries": [],
+      "situation": []
+    }
+  ]
+}
